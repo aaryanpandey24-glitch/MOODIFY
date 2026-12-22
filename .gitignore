@@ -1,0 +1,32 @@
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and model files
+datasets/*
+!datasets/.gitkeep
+*.pkl
+*.joblib
+*.h5
+*.keras
+
+# System files
+.DS_Store
+
+# Frontend
+node_modules/
+dist/
+
+# IDE
+.vscode/
