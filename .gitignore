@@ -16,6 +16,7 @@ __pycache__/
 # Data and model files
 datasets/*
 !datasets/.gitkeep
+backend/db.sqlite3
 *.pkl
 *.joblib
 *.h5
